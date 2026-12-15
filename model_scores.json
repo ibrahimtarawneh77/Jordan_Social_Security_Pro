@@ -1,0 +1,47 @@
+{
+  "en": {
+    "training": 45,
+    "scores": {
+      "NB": {
+        "correct": 13,
+        "n": 36,
+        "accuracy": 0.3611111111111111,
+        "macro_f1": 0.22526219790241678,
+        "unknown": 0
+      },
+      "TFIDF": {
+        "correct": 15,
+        "n": 36,
+        "accuracy": 0.4166666666666667,
+        "macro_f1": 0.3518240044555834,
+        "unknown": 0
+      },
+      "TextBlob": {
+        "correct": 26,
+        "n": 36,
+        "accuracy": 0.7222222222222222,
+        "macro_f1": 0.7202020202020202,
+        "unknown": 0
+      }
+    }
+  },
+  "ar": {
+    "training": 72,
+    "scores": {
+      "NB": {
+        "correct": 25,
+        "n": 36,
+        "accuracy": 0.6944444444444444,
+        "macro_f1": 0.7338603425559947,
+        "unknown": 4
+      },
+      "TFIDF": {
+        "correct": 29,
+        "n": 36,
+        "accuracy": 0.8055555555555556,
+        "macro_f1": 0.8024242424242424,
+        "unknown": 0
+      }
+    }
+  }
+}

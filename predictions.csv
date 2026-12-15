@@ -1,0 +1,181 @@
+﻿language,text,reference,model,prediction
+en,I love how quickly the staff answered my pension question.,positive,NB,positive
+en,I love how quickly the staff answered my pension question.,positive,TFIDF,positive
+en,I love how quickly the staff answered my pension question.,positive,TextBlob,positive
+en,My payment arrived promptly and I am happy with the service.,positive,NB,positive
+en,My payment arrived promptly and I am happy with the service.,positive,TFIDF,positive
+en,My payment arrived promptly and I am happy with the service.,positive,TextBlob,positive
+en,The new portal made my application much easier.,positive,NB,positive
+en,The new portal made my application much easier.,positive,TFIDF,positive
+en,The new portal made my application much easier.,positive,TextBlob,positive
+en,I am grateful that the fund supported us after the accident.,positive,NB,positive
+en,I am grateful that the fund supported us after the accident.,positive,TFIDF,positive
+en,I am grateful that the fund supported us after the accident.,positive,TextBlob,neutral
+en,It is reassuring to have insurance while I work.,positive,NB,positive
+en,It is reassuring to have insurance while I work.,positive,TFIDF,positive
+en,It is reassuring to have insurance while I work.,positive,TextBlob,neutral
+en,The pension office gave me excellent advice.,positive,NB,positive
+en,The pension office gave me excellent advice.,positive,TFIDF,positive
+en,The pension office gave me excellent advice.,positive,TextBlob,positive
+en,I welcome the wider protection for part-time workers.,positive,NB,positive
+en,I welcome the wider protection for part-time workers.,positive,TFIDF,positive
+en,I welcome the wider protection for part-time workers.,positive,TextBlob,positive
+en,My claim went through without a single problem.,positive,NB,positive
+en,My claim went through without a single problem.,positive,TFIDF,positive
+en,My claim went through without a single problem.,positive,TextBlob,negative
+en,The monthly benefit has been a huge relief for our family.,positive,NB,positive
+en,The monthly benefit has been a huge relief for our family.,positive,TFIDF,positive
+en,The monthly benefit has been a huge relief for our family.,positive,TextBlob,positive
+en,The revised rules finally give women fair treatment.,positive,NB,positive
+en,The revised rules finally give women fair treatment.,positive,TFIDF,positive
+en,The revised rules finally give women fair treatment.,positive,TextBlob,positive
+en,I had a great experience registering online.,positive,NB,positive
+en,I had a great experience registering online.,positive,TFIDF,positive
+en,I had a great experience registering online.,positive,TextBlob,positive
+en,The simple instructions helped me check my contributions.,positive,NB,positive
+en,The simple instructions helped me check my contributions.,positive,TFIDF,neutral
+en,The simple instructions helped me check my contributions.,positive,TextBlob,neutral
+en,I am disappointed by the recent pension cuts.,negative,NB,positive
+en,I am disappointed by the recent pension cuts.,negative,TFIDF,positive
+en,I am disappointed by the recent pension cuts.,negative,TextBlob,negative
+en,My application has been stuck for six weeks.,negative,NB,positive
+en,My application has been stuck for six weeks.,negative,TFIDF,positive
+en,My application has been stuck for six weeks.,negative,TextBlob,neutral
+en,The new rules are unfair to people with long careers.,negative,NB,negative
+en,The new rules are unfair to people with long careers.,negative,TFIDF,negative
+en,The new rules are unfair to people with long careers.,negative,TextBlob,negative
+en,My salary deductions keep rising and I cannot afford them.,negative,NB,positive
+en,My salary deductions keep rising and I cannot afford them.,negative,TFIDF,neutral
+en,My salary deductions keep rising and I cannot afford them.,negative,TextBlob,neutral
+en,I hate having to visit the office repeatedly.,negative,NB,positive
+en,I hate having to visit the office repeatedly.,negative,TFIDF,positive
+en,I hate having to visit the office repeatedly.,negative,TextBlob,negative
+en,There is no support for workers like me.,negative,NB,positive
+en,There is no support for workers like me.,negative,TFIDF,positive
+en,There is no support for workers like me.,negative,TextBlob,neutral
+en,I still have no answer about my missing payment.,negative,NB,positive
+en,I still have no answer about my missing payment.,negative,TFIDF,positive
+en,I still have no answer about my missing payment.,negative,TextBlob,negative
+en,The online form is confusing and slow.,negative,NB,positive
+en,The online form is confusing and slow.,negative,TFIDF,positive
+en,The online form is confusing and slow.,negative,TextBlob,negative
+en,I am worried the benefits will not cover my rent.,negative,NB,positive
+en,I am worried the benefits will not cover my rent.,negative,TFIDF,positive
+en,I am worried the benefits will not cover my rent.,negative,TextBlob,neutral
+en,Private employees deserve better protection than this.,negative,NB,positive
+en,Private employees deserve better protection than this.,negative,TFIDF,neutral
+en,Private employees deserve better protection than this.,negative,TextBlob,positive
+en,It is frustrating to be denied disability coverage.,negative,NB,positive
+en,It is frustrating to be denied disability coverage.,negative,TFIDF,positive
+en,It is frustrating to be denied disability coverage.,negative,TextBlob,negative
+en,My employer failed to register me for years.,negative,NB,positive
+en,My employer failed to register me for years.,negative,TFIDF,neutral
+en,My employer failed to register me for years.,negative,TextBlob,negative
+en,Where can I download a statement of my contributions?,neutral,NB,positive
+en,Where can I download a statement of my contributions?,neutral,TFIDF,neutral
+en,Where can I download a statement of my contributions?,neutral,TextBlob,neutral
+en,The annual report lists the value of the fund.,neutral,NB,negative
+en,The annual report lists the value of the fund.,neutral,TFIDF,neutral
+en,The annual report lists the value of the fund.,neutral,TextBlob,neutral
+en,My employer sent the form on Monday.,neutral,NB,positive
+en,My employer sent the form on Monday.,neutral,TFIDF,neutral
+en,My employer sent the form on Monday.,neutral,TextBlob,neutral
+en,How many months count toward early retirement?,neutral,NB,negative
+en,How many months count toward early retirement?,neutral,TFIDF,negative
+en,How many months count toward early retirement?,neutral,TextBlob,positive
+en,The application asks for a date of birth.,neutral,NB,positive
+en,The application asks for a date of birth.,neutral,TFIDF,negative
+en,The application asks for a date of birth.,neutral,TextBlob,neutral
+en,I work in the private sector in Amman.,neutral,NB,positive
+en,I work in the private sector in Amman.,neutral,TFIDF,negative
+en,I work in the private sector in Amman.,neutral,TextBlob,neutral
+en,The website lists the opening hours for each office.,neutral,NB,positive
+en,The website lists the opening hours for each office.,neutral,TFIDF,negative
+en,The website lists the opening hours for each office.,neutral,TextBlob,neutral
+en,Is a copy of my ID required for registration?,neutral,NB,positive
+en,Is a copy of my ID required for registration?,neutral,TFIDF,positive
+en,Is a copy of my ID required for registration?,neutral,TextBlob,neutral
+en,The pension payment appeared on my bank statement.,neutral,NB,positive
+en,The pension payment appeared on my bank statement.,neutral,TFIDF,positive
+en,The pension payment appeared on my bank statement.,neutral,TextBlob,neutral
+en,I read the announcement about the amended law.,neutral,NB,positive
+en,I read the announcement about the amended law.,neutral,TFIDF,positive
+en,I read the announcement about the amended law.,neutral,TextBlob,neutral
+en,The letter explains how service years are counted.,neutral,NB,negative
+en,The letter explains how service years are counted.,neutral,TFIDF,negative
+en,The letter explains how service years are counted.,neutral,TextBlob,neutral
+en,When is the next meeting about insurance coverage?,neutral,NB,negative
+en,When is the next meeting about insurance coverage?,neutral,TFIDF,positive
+en,When is the next meeting about insurance coverage?,neutral,TextBlob,neutral
+ar,عنجد يعطيهم العافية ساعدوني من أول زيارة,positive,NB,positive
+ar,عنجد يعطيهم العافية ساعدوني من أول زيارة,positive,TFIDF,positive
+ar,تجديد البيانات صار أسهل من قبل,positive,NB,negative
+ar,تجديد البيانات صار أسهل من قبل,positive,TFIDF,positive
+ar,أسعدني تعامل موظفة الاستقبال,positive,NB,unknown
+ar,أسعدني تعامل موظفة الاستقبال,positive,TFIDF,positive
+ar,ما قصروا والله حلوا المشكلة بسرعة,positive,NB,positive
+ar,ما قصروا والله حلوا المشكلة بسرعة,positive,TFIDF,positive
+ar,المنصة الجديدة وفرت علي مشوار طويل,positive,NB,unknown
+ar,المنصة الجديدة وفرت علي مشوار طويل,positive,TFIDF,negative
+ar,الحمد لله استلمت المبلغ كامل وفي وقته,positive,NB,positive
+ar,الحمد لله استلمت المبلغ كامل وفي وقته,positive,TFIDF,positive
+ar,كان شرح الموظف ممتاز,positive,NB,positive
+ar,كان شرح الموظف ممتاز,positive,TFIDF,positive
+ar,مبسوط كثير من التحسينات,positive,NB,positive
+ar,مبسوط كثير من التحسينات,positive,TFIDF,positive
+ar,أنصفني تعديل قيمة المعاش,positive,NB,positive
+ar,أنصفني تعديل قيمة المعاش,positive,TFIDF,positive
+ar,خلصت المعاملة وأنا ببيتي يا سلام,positive,NB,negative
+ar,خلصت المعاملة وأنا ببيتي يا سلام,positive,TFIDF,positive
+ar,الدعم الفني متعاون ولبق,positive,NB,positive
+ar,الدعم الفني متعاون ولبق,positive,TFIDF,positive
+ar,صرت مطمّن على مستقبلي,positive,NB,unknown
+ar,صرت مطمّن على مستقبلي,positive,TFIDF,negative
+ar,من مبارح بحاول أسجل والموقع مش شغال,negative,NB,negative
+ar,من مبارح بحاول أسجل والموقع مش شغال,negative,TFIDF,negative
+ar,الاقتطاعات صارت فوق طاقتنا,negative,NB,unknown
+ar,الاقتطاعات صارت فوق طاقتنا,negative,TFIDF,negative
+ar,راتبي التقاعدي ما بكفيني لنص الشهر,negative,NB,negative
+ar,راتبي التقاعدي ما بكفيني لنص الشهر,negative,TFIDF,neutral
+ar,مش مبسوط من مستوى الخدمة,negative,NB,negative
+ar,مش مبسوط من مستوى الخدمة,negative,TFIDF,negative
+ar,تأخير الجواب عطّلني عن شغلي,negative,NB,neutral
+ar,تأخير الجواب عطّلني عن شغلي,negative,TFIDF,neutral
+ar,بتصل كل يوم وما حدا بجاوب,negative,NB,negative
+ar,بتصل كل يوم وما حدا بجاوب,negative,TFIDF,negative
+ar,الانتظار بالفرع كان مزعج جدا,negative,NB,negative
+ar,الانتظار بالفرع كان مزعج جدا,negative,TFIDF,negative
+ar,التعامل معي كان سيئ,negative,NB,positive
+ar,التعامل معي كان سيئ,negative,TFIDF,negative
+ar,ضاع وقتي وأنا بلف بين المكاتب,negative,NB,negative
+ar,ضاع وقتي وأنا بلف بين المكاتب,negative,TFIDF,positive
+ar,النظام الجديد أصعب من القديم,negative,NB,positive
+ar,النظام الجديد أصعب من القديم,negative,TFIDF,positive
+ar,مش قادر أفهم هالإجراءات المعقدة,negative,NB,negative
+ar,مش قادر أفهم هالإجراءات المعقدة,negative,TFIDF,negative
+ar,ليش الخصم مرتفع لهالدرجة,negative,NB,negative
+ar,ليش الخصم مرتفع لهالدرجة,negative,TFIDF,negative
+ar,وين بقدر ألاقي نموذج الطلب,neutral,NB,neutral
+ar,وين بقدر ألاقي نموذج الطلب,neutral,TFIDF,neutral
+ar,دخلت على حساب الضمان بعد الظهر,neutral,NB,positive
+ar,دخلت على حساب الضمان بعد الظهر,neutral,TFIDF,neutral
+ar,شو المطلوب عشان أعدل عنواني,neutral,NB,neutral
+ar,شو المطلوب عشان أعدل عنواني,neutral,TFIDF,neutral
+ar,كم اشتراك مسجل باسمي,neutral,NB,neutral
+ar,كم اشتراك مسجل باسمي,neutral,TFIDF,neutral
+ar,المراجعة الجاية يوم الأحد,neutral,NB,negative
+ar,المراجعة الجاية يوم الأحد,neutral,TFIDF,neutral
+ar,كيف أطلع كشف من التطبيق,neutral,NB,neutral
+ar,كيف أطلع كشف من التطبيق,neutral,TFIDF,neutral
+ar,هل بحتاج موعد قبل زيارة المكتب,neutral,NB,neutral
+ar,هل بحتاج موعد قبل زيارة المكتب,neutral,TFIDF,neutral
+ar,أرسلت الوثائق بالبريد الإلكتروني,neutral,NB,neutral
+ar,أرسلت الوثائق بالبريد الإلكتروني,neutral,TFIDF,positive
+ar,أي ساعة ببلش الدوام,neutral,NB,neutral
+ar,أي ساعة ببلش الدوام,neutral,TFIDF,neutral
+ar,المبلغ ظاهر في كشف الحساب,neutral,NB,neutral
+ar,المبلغ ظاهر في كشف الحساب,neutral,TFIDF,neutral
+ar,بدي أعرف متى موعد الصرف,neutral,NB,neutral
+ar,بدي أعرف متى موعد الصرف,neutral,TFIDF,neutral
+ar,استفساري عن اشتراكات القطاع الخاص,neutral,NB,neutral
+ar,استفساري عن اشتراكات القطاع الخاص,neutral,TFIDF,neutral

@@ -1,0 +1,8 @@
+# Direct dependencies tested with Python 3.12
+pandas==3.0.1
+numpy==2.3.5
+matplotlib==3.11.2
+textblob==0.20.1
+wordcloud==1.9.6
+openpyxl==3.1.5
+python-docx==1.2.0
